@@ -26229,6 +26229,36 @@
       "ship": 36,
       "uav": 633664,
       "created_at": "2026-12-05T17:26:06.983Z"
+    },
+    {
+      "id": 1748,
+      "militaryPersonnel": 1672784,
+      "jet": 457,
+      "copter": 356,
+      "tank": 12543,
+      "armoredCombatVehicle": 26123,
+      "artillerySystem": 53368,
+      "airDefenceSystem": 1802,
+      "mlrs": 2338,
+      "supplyVehicle": 186590,
+      "ship": 36,
+      "uav": 636621,
+      "created_at": "2026-12-07T22:02:53.930Z"
+    },
+    {
+      "id": 1747,
+      "militaryPersonnel": 1670117,
+      "jet": 457,
+      "copter": 356,
+      "tank": 12543,
+      "armoredCombatVehicle": 26115,
+      "artillerySystem": 53327,
+      "airDefenceSystem": 1797,
+      "mlrs": 2335,
+      "supplyVehicle": 185891,
+      "ship": 36,
+      "uav": 634979,
+      "created_at": "2026-12-06T00:00:00.000Z"
     }
   ]
 }
