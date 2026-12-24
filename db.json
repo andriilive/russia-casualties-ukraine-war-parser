@@ -26499,6 +26499,21 @@
       "ship": 36,
       "uav": 652980,
       "created_at": "2026-12-23T15:56:24.522Z"
+    },
+    {
+      "id": 1765,
+      "militaryPersonnel": 1703459,
+      "jet": 457,
+      "copter": 356,
+      "tank": 12610,
+      "armoredCombatVehicle": 26526,
+      "artillerySystem": 53902,
+      "airDefenceSystem": 1822,
+      "mlrs": 2363,
+      "supplyVehicle": 193446,
+      "ship": 36,
+      "uav": 653970,
+      "created_at": "2026-12-24T15:51:23.423Z"
     }
   ]
 }
